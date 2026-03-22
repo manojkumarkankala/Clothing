@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rajitha Clothing - Elegant Sarees &amp; Dresses</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div id="loader" class="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2><i class="fas fa-gem"></i> Rajitha Clothing</h2>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+                <li><a href="#videos" class="nav-link" data-page="videos">Videos</a></li>
+                <li><a href="#admin" class="nav-link" data-page="admin">Admin</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <div class="hero">
+                <h1>Discover Elegant Sarees &amp; Dresses</h1>
+                <p>Timeless beauty in every thread</p>
+            </div>
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be loaded here by JS -->
+            </div>
+        </section>
+
+        <!-- Videos Page -->
+        <section id="videos" class="page">
+            <h2 class="section-title">Latest Fashion Videos</h2>
+            <div class="videos-grid" id="videos-grid">
+                <!-- Videos will be loaded here by JS -->
+            </div>
+        </section>
+
+        <!-- Admin Page -->
+        <section id="admin" class="page">
+            <h2 class="section-title">Admin Panel</h2>
+            
+            <!-- Add Product Form -->
+            <div class="admin-form">
+                <h3><i class="fas fa-plus"></i> Add New Product</h3>
+                <form id="add-product-form">
+                    <input type="text" id="product-name" placeholder="Item Name (e.g., Kanjeevaram Saree)" required>
+                    <input type="number" id="product-price" placeholder="Price (₹)" required>
+                    <textarea id="product-desc" placeholder="Description" required></textarea>
+                    <input type="url" id="product-image" placeholder="Image URL" required>
+                    <input type="url" id="product-video" placeholder="YouTube Video URL (optional)">
+                    <button type="submit"><i class="fas fa-save"></i> Add Product</button>
+                </form>
+            </div>
+
+            <!-- Add Video Form -->
+            <div class="admin-form">
+                <h3><i class="fas fa-video"></i> Add New Video</h3>
+                <form id="add-video-form">
+                    <input type="url" id="video-link" placeholder="YouTube Video URL" required>
+                    <button type="submit"><i class="fas fa-save"></i> Add Video</button>
+                </form>
+            </div>
+
+            <!-- Manage Products -->
+            <div class="manage-section">
+                <h3><i class="fas fa-box"></i> Manage Products</h3>
+                <div id="manage-products">
+                    <!-- Products list will be loaded here -->
+                </div>
+            </div>
+
+            <!-- Manage Videos -->
+            <div class="manage-section">
+                <h3><i class="fas fa-play"></i> Manage Videos</h3>
+                <div id="manage-videos">
+                    <!-- Videos list will be loaded here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Details Modal -->
+    <div id="details-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&amp;times;</span>
+            <div id="modal-body">
+                <!-- Product details loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
